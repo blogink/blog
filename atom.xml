@@ -11,7 +11,26 @@
   <rights>All rights reserved 2026, R҉anhm⌬</rights>
   <subtitle>不受律束，笔随兴至</subtitle>
   <title>雨梦清欢</title>
-  <updated>2026-11-26T09:00:00.000Z</updated>
+  <updated>2026-11-29T05:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>R҉anhm⌬</name>
+    </author>
+    <category term="软件经验" scheme="https://blog.sakurink.eu.org/categories/%E8%BD%AF%E4%BB%B6%E7%BB%8F%E9%AA%8C/"/>
+    <category term="AI" scheme="https://blog.sakurink.eu.org/tags/AI/"/>
+    <category term="折腾" scheme="https://blog.sakurink.eu.org/tags/%E6%8A%98%E8%85%BE/"/>
+    <category term="Dettato" scheme="https://blog.sakurink.eu.org/tags/Dettato/"/>
+    <category term="MIDI" scheme="https://blog.sakurink.eu.org/tags/MIDI/"/>
+    <id>https://blog.sakurink.eu.org/posts/1291237450/</id>
+    <link href="https://blog.sakurink.eu.org/posts/1291237450/"/>
+    <published>2026-11-29T04:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>Dettato 是一款音频转 MIDI 的转录器，其代码和模型权重均以 Apache-2.0 发布，训练数据来自 URMP 数据集。</p>
+<p>它的主要功能是将音频文件（如 MP3、WAV 等）转换成 MIDI]]>
+    </summary>
+    <title>Dettato 初体验：把音频拆成几条 MIDI 轨道</title>
+    <updated>2026-11-29T05:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>R҉anhm⌬</name>
@@ -150,20 +169,5 @@
     <summary>如果我从一部作品里读不出任何教育意义，它对我而言还算不算好作品？以及，非要给它安一个教育意义，会发生什么？</summary>
     <title>好作品必须有教育意义吗？Ⅱ</title>
     <updated>2026-10-29T12:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>R҉anhm⌬</name>
-    </author>
-    <category term="卷底青锋" scheme="https://blog.sakurink.eu.org/categories/%E5%8D%B7%E5%BA%95%E9%9D%92%E9%94%8B/"/>
-    <category term="杂谈" scheme="https://blog.sakurink.eu.org/tags/%E6%9D%82%E8%B0%88/"/>
-    <category term="闪念" scheme="https://blog.sakurink.eu.org/tags/%E9%97%AA%E5%BF%B5/"/>
-    <category term="教育" scheme="https://blog.sakurink.eu.org/tags/%E6%95%99%E8%82%B2/"/>
-    <id>https://blog.sakurink.eu.org/posts/2543520797/</id>
-    <link href="https://blog.sakurink.eu.org/posts/2543520797/"/>
-    <published>2026-10-28T09:00:00.000Z</published>
-    <summary>好的作品一定要让观众学到些什么吗？在讨论这个问题之前，先绕个弯：观点讨论里常冒出来的那句&quot;你有什么资格教我做事&quot;，到底在问什么？</summary>
-    <title>好作品必须有教育意义吗？Ⅰ</title>
-    <updated>2026-10-28T09:00:00.000Z</updated>
   </entry>
 </feed>

@@ -6,7 +6,7 @@
     <description>不受律束，笔随兴至</description>
     <language>zh-CN</language>
     <copyright>All rights reserved 2026, R҉anhm⌬</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:00:00 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.sakurink.eu.org/source/img/favicon.png</url>
@@ -14,6 +14,21 @@
       <link>https://blog.sakurink.eu.org/</link>
     </image>
     <atom:link href="https://blog.sakurink.eu.org/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dettato 初体验：把音频拆成几条 MIDI 轨道</title>
+      <link>https://blog.sakurink.eu.org/posts/1291237450/</link>
+      <description>
+        <![CDATA[<p>Dettato 是一款音频转 MIDI 的转录器，其代码和模型权重均以 Apache-2.0 发布，训练数据来自 URMP 数据集。</p>
+<p>它的主要功能是将音频文件（如 MP3、WAV 等）转换成 MIDI]]>
+      </description>
+      <author>R҉anhm⌬</author>
+      <category domain="https://blog.sakurink.eu.org/categories/%E8%BD%AF%E4%BB%B6%E7%BB%8F%E9%AA%8C/">软件经验</category>
+      <category domain="https://blog.sakurink.eu.org/tags/AI/">AI</category>
+      <category domain="https://blog.sakurink.eu.org/tags/%E6%8A%98%E8%85%BE/">折腾</category>
+      <category domain="https://blog.sakurink.eu.org/tags/Dettato/">Dettato</category>
+      <category domain="https://blog.sakurink.eu.org/tags/MIDI/">MIDI</category>
+      <pubDate>Sun, 29 Nov 2026 04:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Rime 雾凇拼音挂载万象模型</title>
       <link>https://blog.sakurink.eu.org/posts/1992297658/</link>
@@ -116,17 +131,6 @@
       <category domain="https://blog.sakurink.eu.org/tags/%E9%97%AA%E5%BF%B5/">闪念</category>
       <category domain="https://blog.sakurink.eu.org/tags/%E6%95%99%E8%82%B2/">教育</category>
       <pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>好作品必须有教育意义吗？Ⅰ</title>
-      <link>https://blog.sakurink.eu.org/posts/2543520797/</link>
-      <description>好的作品一定要让观众学到些什么吗？在讨论这个问题之前，先绕个弯：观点讨论里常冒出来的那句&quot;你有什么资格教我做事&quot;，到底在问什么？</description>
-      <author>R҉anhm⌬</author>
-      <category domain="https://blog.sakurink.eu.org/categories/%E5%8D%B7%E5%BA%95%E9%9D%92%E9%94%8B/">卷底青锋</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E6%9D%82%E8%B0%88/">杂谈</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E9%97%AA%E5%BF%B5/">闪念</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E6%95%99%E8%82%B2/">教育</category>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
