@@ -6,7 +6,7 @@
     <description>不受律束，笔随兴至</description>
     <language>zh-CN</language>
     <copyright>All rights reserved 2026, R҉anhm⌬</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:30:00 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.sakurink.eu.org/source/img/favicon.png</url>
@@ -14,6 +14,19 @@
       <link>https://blog.sakurink.eu.org/</link>
     </image>
     <atom:link href="https://blog.sakurink.eu.org/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>降噪耳机戴久了会影响听力吗</title>
+      <link>https://blog.sakurink.eu.org/posts/577101934/</link>
+      <description>
+        <![CDATA[<p>主动降噪（Active Noise Cancellation，ANC）是基于声波反向抵消原理的噪声控制技术，主要应用于耳机、汽车及室内环境噪声管理领域。 其核心技术通过 MEMS]]>
+      </description>
+      <author>R҉anhm⌬</author>
+      <category domain="https://blog.sakurink.eu.org/categories/%E7%BB%98%E8%A7%88%E4%B8%89%E5%8D%83/">绘览三千</category>
+      <category domain="https://blog.sakurink.eu.org/tags/%E6%9D%82%E8%B0%88/">杂谈</category>
+      <category domain="https://blog.sakurink.eu.org/tags/%E4%BA%BA%E4%B8%8EAI/">人与AI</category>
+      <category domain="https://blog.sakurink.eu.org/tags/%E3%80%8C%E6%88%91%E3%80%8D/">「我」</category>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>西绪福斯，你幸福吗</title>
       <link>https://blog.sakurink.eu.org/posts/3036215441/</link>
@@ -120,18 +133,6 @@
       <category domain="https://blog.sakurink.eu.org/tags/AI%E7%BB%98%E5%9B%BE/">AI绘图</category>
       <category domain="https://blog.sakurink.eu.org/tags/Stable-Diffusion/">Stable Diffusion</category>
       <pubDate>Sat, 31 Oct 2026 01:52:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>赛博花瓶</title>
-      <link>https://blog.sakurink.eu.org/posts/2712698397/</link>
-      <description>二游把故事装进游戏的壳里，大多活成了一只花瓶</description>
-      <author>R҉anhm⌬</author>
-      <category domain="https://blog.sakurink.eu.org/categories/%E5%8D%B7%E5%BA%95%E9%9D%92%E9%94%8B/">卷底青锋</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E6%9D%82%E8%B0%88/">杂谈</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E6%B8%B8%E6%88%8F/">游戏</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E9%97%AA%E5%BF%B5/">闪念</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/">二次元</category>
-      <pubDate>Fri, 30 Oct 2026 05:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
