@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, R҉anhm⌬</rights>
   <subtitle>不受律束，笔随兴至</subtitle>
   <title>雨梦清欢</title>
-  <updated>2026-12-24T14:00:00.000Z</updated>
+  <updated>2026-12-29T05:00:00.000Z</updated>
+  <entry>
+    <author>
+      <name>R҉anhm⌬</name>
+    </author>
+    <category term="闲聊随写" scheme="https://blog.sakurink.eu.org/categories/%E9%97%B2%E8%81%8A%E9%9A%8F%E5%86%99/"/>
+    <category term="AI" scheme="https://blog.sakurink.eu.org/tags/AI/"/>
+    <category term="劳动" scheme="https://blog.sakurink.eu.org/tags/%E5%8A%B3%E5%8A%A8/"/>
+    <category term="社会" scheme="https://blog.sakurink.eu.org/tags/%E7%A4%BE%E4%BC%9A/"/>
+    <id>https://blog.sakurink.eu.org/posts/1506319640/</id>
+    <link href="https://blog.sakurink.eu.org/posts/1506319640/"/>
+    <published>2026-12-28T12:10:00.000Z</published>
+    <summary>
+      <![CDATA[<p>一般这个时候该准备“年度总结”了，有些平台还会替用户生成画像（Bilibili 连顺手发布的按钮都给了）。流水账一样的东西，不过是告诉别人自己这一年干了什么；可真把那些数字可视化处理一下，确实能给不少人带来一点成就感。按照这些平台的做法，我把今年写的东西丢给 AI]]>
+    </summary>
+    <title>浮生散笺 7EA 08</title>
+    <updated>2026-12-29T05:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>R҉anhm⌬</name>
@@ -157,19 +174,5 @@
     <summary>套公式可以节省考虑意外情况的精力，也是很容易无聊的，也是 AI 如鱼得水的。</summary>
     <title>好作品必须有教育意义吗？Ⅳ</title>
     <updated>2026-11-08T12:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>R҉anhm⌬</name>
-    </author>
-    <category term="影音文娱" scheme="https://blog.sakurink.eu.org/categories/%E5%BD%B1%E9%9F%B3%E6%96%87%E5%A8%B1/"/>
-    <category term="加缪" scheme="https://blog.sakurink.eu.org/tags/%E5%8A%A0%E7%BC%AA/"/>
-    <category term="文学" scheme="https://blog.sakurink.eu.org/tags/%E6%96%87%E5%AD%A6/"/>
-    <id>https://blog.sakurink.eu.org/posts/274218671/</id>
-    <link href="https://blog.sakurink.eu.org/posts/274218671/"/>
-    <published>2026-11-03T10:30:00.000Z</published>
-    <summary>法庭没有删掉默尔索任何一句真话，只是重新排了一遍。《局外人》让我看到的，不是一个人因为撒谎而死，而是因为只会说准话而终于没有活路。没有表演悲伤、悔恨和人性，和别人不一样，这是他的“罪过”。他始终没有学会用别人期待的方式说话。</summary>
-    <title>因为阳光太耀眼了</title>
-    <updated>2026-11-03T10:30:00.000Z</updated>
   </entry>
 </feed>

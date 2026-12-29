@@ -6,7 +6,7 @@
     <description>不受律束，笔随兴至</description>
     <language>zh-CN</language>
     <copyright>All rights reserved 2026, R҉anhm⌬</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:00:00 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.sakurink.eu.org/source/img/favicon.png</url>
@@ -14,6 +14,19 @@
       <link>https://blog.sakurink.eu.org/</link>
     </image>
     <atom:link href="https://blog.sakurink.eu.org/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>浮生散笺 7EA 08</title>
+      <link>https://blog.sakurink.eu.org/posts/1506319640/</link>
+      <description>
+        <![CDATA[<p>一般这个时候该准备“年度总结”了，有些平台还会替用户生成画像（Bilibili 连顺手发布的按钮都给了）。流水账一样的东西，不过是告诉别人自己这一年干了什么；可真把那些数字可视化处理一下，确实能给不少人带来一点成就感。按照这些平台的做法，我把今年写的东西丢给 AI]]>
+      </description>
+      <author>R҉anhm⌬</author>
+      <category domain="https://blog.sakurink.eu.org/categories/%E9%97%B2%E8%81%8A%E9%9A%8F%E5%86%99/">闲聊随写</category>
+      <category domain="https://blog.sakurink.eu.org/tags/AI/">AI</category>
+      <category domain="https://blog.sakurink.eu.org/tags/%E5%8A%B3%E5%8A%A8/">劳动</category>
+      <category domain="https://blog.sakurink.eu.org/tags/%E7%A4%BE%E4%BC%9A/">社会</category>
+      <pubDate>Mon, 28 Dec 2026 12:10:00 GMT</pubDate>
+    </item>
     <item>
       <title>赋予意义的意义</title>
       <link>https://blog.sakurink.eu.org/posts/2268797492/</link>
@@ -123,16 +136,6 @@
       <category domain="https://blog.sakurink.eu.org/categories/%E9%97%B2%E8%81%8A%E9%9A%8F%E5%86%99/">闲聊随写</category>
       <category domain="https://blog.sakurink.eu.org/tags/%E9%97%AA%E5%BF%B5/">闪念</category>
       <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>因为阳光太耀眼了</title>
-      <link>https://blog.sakurink.eu.org/posts/274218671/</link>
-      <description>法庭没有删掉默尔索任何一句真话，只是重新排了一遍。《局外人》让我看到的，不是一个人因为撒谎而死，而是因为只会说准话而终于没有活路。没有表演悲伤、悔恨和人性，和别人不一样，这是他的“罪过”。他始终没有学会用别人期待的方式说话。</description>
-      <author>R҉anhm⌬</author>
-      <category domain="https://blog.sakurink.eu.org/categories/%E5%BD%B1%E9%9F%B3%E6%96%87%E5%A8%B1/">影音文娱</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E5%8A%A0%E7%BC%AA/">加缪</category>
-      <category domain="https://blog.sakurink.eu.org/tags/%E6%96%87%E5%AD%A6/">文学</category>
-      <pubDate>Tue, 03 Nov 2026 10:30:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
